@@ -43,11 +43,13 @@
   next() { return this.t[this.i++]; }
   nextInt() { return +this.next(); }
   nextBigInt() { return BigInt(this.next()); }
+  nextInts(n) { return Array.from({ length: n }, () => this.nextInt()); }
+  nextGrid(h, w) { return Array.from({ length: h }, () => this.nextInts(w)); }
 }
-          
-function main(){
-    const sc = new Scanner();
-    //処理はここから
+
+function main() {
+  const sc = new Scanner();
+  //処理はここから
 }
 
 main();</code></pre>
